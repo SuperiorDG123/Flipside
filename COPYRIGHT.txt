@@ -1,0 +1,9 @@
+Flipside
+Created by NICHE WERKS
+Copyright (c) 2026 NICHE WERKS
+
+Flipside is free to use. If you copy it or build on it, this notice and the credit to NICHE WERKS must stay in place.
+
+The emulators Flipside runs were made by other people and stay under their own licences:
+FCEUmm, Snes9x, Genesis Plus GX, Gambatte, mGBA, Beetle VB, melonDS, NooDS, Azahar, Mupen64Plus-Next, PCSX ReARMed, PPSSPP.
+The full list, with every licence, is in LICENCES.txt and in Flipside under Settings, About, Licences.

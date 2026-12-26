@@ -1,0 +1,48 @@
+THE EMULATORS FLIPSIDE USES, AND WHERE THEIR SOURCE CODE IS
+
+These files were made by other people. They are not part of Flipside, they are not
+changed in any way, and each one stays under its own licence. Flipside downloads them
+the first time it opens. They were published by the libretro project on 24 December 2026.
+
+The exact source code for each file:
+
+fceumm.so.gz             FCEUmm (NES), GNU GPL 2
+https://github.com/libretro/libretro-fceumm/tree/fb919fb6fa881aaa6279b765d480220579e5c606
+
+snes9x.so.gz             Snes9x (Super Nintendo), Snes9x licence, non-commercial
+https://github.com/libretro/snes9x/tree/af870e0e46e02c64818d02db221040cc06d4aafc
+
+genesis_plus_gx.so.gz    Genesis Plus GX (Mega Drive, Master System, Game Gear), non-commercial
+https://github.com/libretro/Genesis-Plus-GX/tree/51348f65738b0c75f4b8b4488fbc67645e3769af
+
+gambatte.so.gz           Gambatte (Game Boy, Game Boy Color), GNU GPL 2
+https://github.com/libretro/gambatte-libretro/tree/c0d68b5558324305da54bd5d1a31af66c4b0bf5a
+
+mgba.so.gz               mGBA (Game Boy Advance), Mozilla Public License 2.0
+https://github.com/libretro/mgba/tree/0756cfb071bf1031b60777cfa02efa360a015c32
+
+mednafen_vb.so.gz        Beetle VB (Virtual Boy), GNU GPL 2
+https://github.com/libretro/beetle-vb-libretro/tree/3d8052cfee21bf3987545edc684c37f150155d4f
+
+melonds.so.gz            melonDS (Nintendo DS), GNU GPL 3
+https://github.com/libretro/melonDS/tree/4081e8358e66f1ea11879560be6b813dfeaab75a
+
+noods.so.gz              NooDS (Nintendo DS), GNU GPL 3
+https://github.com/jonian/libretro-noods/tree/9a2665306927ede64f4b5c109df79f4015607dbc
+(NooDS itself is by Hydr8gon: https://github.com/Hydr8gon/NooDS)
+
+azahar.so.gz             Azahar (Nintendo 3DS), GNU GPL 2 or later
+https://github.com/azahar-emu/azahar/tree/254ac1800a2c1995523eb6dfb7fa255b549e9e80
+
+mupen64plus_next.so.gz   Mupen64Plus-Next (Nintendo 64), GNU GPL 2
+https://github.com/libretro/mupen64plus-libretro-nx/tree/8623e490a8773fcb6c10f424cebbdb0ac44e88ea
+
+pcsx_rearmed.so.gz       PCSX ReARMed (PlayStation), GNU GPL 2
+https://github.com/libretro/pcsx_rearmed/tree/e18c57469424764a191275868fa292da5899cb42
+
+ppsspp.so.gz             PPSSPP (PSP), GNU GPL 2 or later
+https://github.com/hrydgard/ppsspp/tree/4795d7b915a2bfff3ec6337ddb98cfca0edf43b1
+
+Every licence in full is in LICENCES.txt.
+
+The Super Nintendo and Mega Drive emulators may not be sold, or used in anything sold.
