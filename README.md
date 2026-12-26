@@ -8,6 +8,10 @@
 
 Flipside puts your games, saves, cheats and artwork in one place. It fetches the emulators for you with one press the first time you open it, so there's nothing else to install. Point it at your games folder and play.
 
+<a href="https://apps.obtainium.imranr.dev/redirect?r=obtainium://app/%7B%22id%22%3A%22com.nichewerks.flipside%22%2C%22url%22%3A%22https%3A%2F%2Fgithub.com%2FSuperiorDG123%2FFlipside%22%2C%22author%22%3A%22NICHE%20WERKS%22%2C%22name%22%3A%22Flipside%22%7D"><img src="obtainium.png" alt="Add to Obtainium" height="48"></a>
+
+If you use Obtainium, press that button to add Flipside and get new versions as they come out.
+
 **This app is brand new, and it's only been tested on one handheld:** a Retroid Pocket Duo on Android 16 (software V1.0.0.157, November 2026). It should run on other handhelds, but nobody has tried them yet, so expect the odd glitch.
 
 **Found a bug? Please report it.** That's how it gets fixed. In Flipside, go to Settings, then Report a problem, and it fills in most of the details for you. If Flipside won't open, use the [bug report form](https://docs.google.com/forms/d/e/1FAIpQLScVg-S8mWHNuBv8-Ws9hmQtnrr57zBZO_W8DaTOrtc7TZwzCg/viewform). You don't need an account for either. You can also open an issue here if you have a GitHub account.
